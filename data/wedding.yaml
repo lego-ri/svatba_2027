@@ -36,10 +36,10 @@ schedule:
     title: "Příjezd hostů"
 
   - time: "13:00"
-    title: "Řekneme si<br>ANO"
+    title: "Obřad"
 
   - time: "14:30"
-    title: "Odpolední raut"
+    title: "Konec formalit,<br>začátek zábavy"
 
 # ── Ubytování ────────────────────────────────────────────────
 accommodation:
@@ -48,8 +48,8 @@ accommodation:
 
 # ── Dress code ───────────────────────────────────────────────
 dress_code:
-  description: "Dress code není nijak předepsaný, vezměte si to, v čem se budete cítit dobře a pohodlně. Pokud byste se však chtěli sladit s výzdobou svatby, ponese se v tónech modré a žluté."
-  terrain_warning: "Obřad se koná na trávníku — dámy, doporučujeme pohodlnou obuv bez jehlových podpatků (např. klínky nebo širší podpatky)."
+  description: "Vezměte si to, v čem se budete cítit dobře a pohodlně. Pokud byste se však chtěli sladit s výzdobou svatby, ponese se v tónech modré a žluté."
+  terrain_warning: "Prosíme abyste se vyhnuli bílé barvě, ta tento den patří jen nevěstě."
   palette:
     - name: "Citronová žlutá"
       hex: "#F5C928"
@@ -73,7 +73,7 @@ colors:
 
 # ── Dary ─────────────────────────────────────────────────────
 gifts:
-  description: "Největším darem je pro nás vaše přítomnost! Pokud nás ale chcete obdarovat, budeme rádi za finanční příspěvek na naše líbánky."
+  description: "Největším darem je pro nás vaše přítomnost! Pokud nás ale chcete obdarovat, budeme rádi za finanční příspěvek na naši svatební cestu."
   type: "monetary"
 
 # ── Děti & mazlíčci ─────────────────────────────────────────
@@ -82,16 +82,18 @@ pets:
 
 # ── Aby vás nic nepřekvapilo ──────────────────────────────────
 surprises:
-  title: "Aby vás nic nepřekvapilo"
+  title: "Doplňující informace"
   entries:
     - title: "Obřad je venku"
-      description: "Obřad se koná pod širým nebem — v případě deště budeme mít připravené deštníky, nemusíte si nosit vlastní."
+      description: "Obřad se koná pod širým nebem, v případě deště budeme mít připravené deštníky, nemusíte si nosit vlastní."
     - title: "Trávník & obuv"
-      description: "Areál statku je travnatý, proto dámy ocení širší podpatky nebo společenské klínky."
+      description: "Areál statku je travnatý, zvolte vhodnou obuv."
     - title: "Jak s jídlem"
       description: "Při příjezdu vám nabídneme kanapky, ve 14:30 bude oběd a od 19:00 bude grilování."
     - title: "Zvířecí mazlíčci"
       description: "Své čtyřnohé mazlíčky nechte prosím doma."
+    - title: "Stavění stanů"
+      description: "Stany se budou stavět po odpoledním rautu. Nebojte, myslíme na to v programu."
 
 # ── Kontakty na den D ────────────────────────────────────────
 contacts:
