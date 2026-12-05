@@ -757,6 +757,11 @@ h1, h2, h3, h4 {
     margin-top: 2rem;
 }
 
+.contacts-subtext-secondary {
+    margin-top: 3rem;
+    text-align: center;
+}
+
 .contact-open-item {
     display: flex;
     flex-direction: column;
