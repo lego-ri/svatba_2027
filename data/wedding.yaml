@@ -105,15 +105,15 @@ contacts:
     phone: "+420 722 200 432"
     role: "Nevěsta"
 
-wedding_day_contacts_message: "V den svatby vám rádi pomohou tito vyvolení:"
+wedding_day_contacts_message: "V den svatby vám rádi pomohou tito vyvolení (dobrovolníci hlaste se):"
 wedding_day_contacts:
-  - name: "Jan"
-    phone: "+420777777777"
-    role: "svědek"
+  - name: "Frajer"
+    phone: "..."
+    role: "největší"
 
-  - name: "Jan2"
-    phone: "+420777777777"
-    role: "svědek"
+  - name: "Borka"
+    phone: "..."
+    role: "krásná"
 
 # ── Soukromí & přístup ───────────────────────────────────────
 privacy:
